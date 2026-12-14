@@ -1,0 +1,14 @@
+{
+  "name": "synthobs-neutron-world-model",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Neutron as World Model · ENGINE_SHELF #57 · FractiSI Frontier expedition",
+  "scripts": {
+    "research": "node scripts/run_empirical_pipeline.mjs",
+    "test": "node scripts/run_empirical_pipeline.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
